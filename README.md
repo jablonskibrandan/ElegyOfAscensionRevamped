@@ -1,6 +1,6 @@
 # ELEGY OF ASCENSION
 
-This project will be the first release from Atheerium Powered Fantasy, an Indie studio consisting of 7 individuals!
+This project will be the first release from Atheerium Powered Fantasy, an Indie studio consisting of 6 individuals!
 
 Let's Talk A bit about them.
 
@@ -10,7 +10,7 @@ Hexa-Nova: The man with the plan. Legit came up with the entire game because he'
 
 Minl: Artist working on the background and foreground as well as many icons displayed in the game. Her ability to deliver is truly unmatched.
 
-Cash-Bandicoot: Literally the coder of all time??! How does he do it? The rest of us will never know... (lots of hard work and an insane skillset)
+Cash-Brandicoot: Literally the coder of all time??! How does he do it? The rest of us will never know... (lots of hard work and an insane skillset)
 
 Soph: Artist working on interactable game "objects" (NPCS, bosses, powerups, platforms, etc.) She is way too obsessed with this game for her own good.
 
